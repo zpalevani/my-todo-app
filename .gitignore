@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+client/.next/
+client/out/
+
+# Environment variables
+.env
+.env.local
+
+# Database (Don't push your actual data!)
+*.db
+*.sqlite
+
+# OS generated files
+.DS_Store
+Thumbs.db
