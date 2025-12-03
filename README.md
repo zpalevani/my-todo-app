@@ -1,6 +1,8 @@
 # Full Stack To-Do Application
 A modern Task Management application built with **Next.js** (Frontend) and **Express.js** (Backend), using **SQLite** for storage. Styled with **Tailwind CSS** and **shadcn/ui**.
 
+<img width="478" height="267" alt="Screenshot 2025-12-02 200934" src="https://github.com/user-attachments/assets/45a02585-7bda-4a56-b2dc-3be74e5e21bf" />
+
 ## 🚀 Tech Stack
 ### Frontend (`/client`)
 - Next.js (App Router)
